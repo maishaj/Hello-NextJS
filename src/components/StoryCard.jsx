@@ -11,6 +11,8 @@ export default function StoryCard({ story }) {
         <Image
           src={story.image}
           alt={story.name}
+          width={500}
+          height={500}
           className="w-16 h-16 rounded-full object-cover"
         />
         <div>

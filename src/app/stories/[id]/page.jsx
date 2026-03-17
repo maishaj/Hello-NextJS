@@ -75,6 +75,8 @@ const StoryDetailsPage = async({params}) => {
         <Image
           src={story.image}
           alt={story.name}
+          width={500}
+          height={500}
           className="w-24 h-24 rounded-full object-cover"
         />
         <div>
